@@ -1,0 +1,72 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "location": {
+            "value": "eastus"
+        },
+        "networkInterfaceName": {
+            "value": "vm-retailnova-mgmt-01713"
+        },
+        "enableAcceleratedNetworking": {
+            "value": true
+        },
+        "subnetName": {
+            "value": "snet-management"
+        },
+        "virtualNetworkId": {
+            "value": "/subscriptions/b8e2d28d-8027-46b0-9a0d-d37dbc60c636/resourceGroups/rg-retailnova-sec-lab/providers/Microsoft.Network/virtualNetworks/vnet-retailnova-analytics"
+        },
+        "virtualMachineName": {
+            "value": "vm-retailnova-mgmt-01"
+        },
+        "virtualMachineComputerName": {
+            "value": "vm-retailnova-mgmt-01"
+        },
+        "virtualMachineRG": {
+            "value": "rg-retailnova-sec-lab"
+        },
+        "osDiskType": {
+            "value": "StandardSSD_LRS"
+        },
+        "osDiskDeleteOption": {
+            "value": "Delete"
+        },
+        "virtualMachineSize": {
+            "value": "Standard_DC1s_v3"
+        },
+        "nicDeleteOption": {
+            "value": "Delete"
+        },
+        "hibernationEnabled": {
+            "value": false
+        },
+        "adminUsername": {
+            "value": "azureuser"
+        },
+        "adminPassword": {
+            "value": null
+        },
+        "enablePeriodicAssessment": {
+            "value": "ImageDefault"
+        },
+        "autoShutdownStatus": {
+            "value": "Enabled"
+        },
+        "autoShutdownTime": {
+            "value": "23:00"
+        },
+        "autoShutdownTimeZone": {
+            "value": "Pacific SA Standard Time"
+        },
+        "autoShutdownNotificationStatus": {
+            "value": "Enabled"
+        },
+        "autoShutdownNotificationLocale": {
+            "value": "es"
+        },
+        "autoShutdownNotificationEmail": {
+            "value": "valelumaggini98@hotmail.com"
+        }
+    }
+}
